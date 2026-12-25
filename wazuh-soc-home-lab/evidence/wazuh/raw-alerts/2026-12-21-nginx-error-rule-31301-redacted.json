@@ -1,0 +1,49 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.21",
+  "_id": "1A-JmaIBgWTKftErV_tX",
+  "_score": null,
+  "_source": {
+    "input": {
+      "type": "log"
+    },
+    "agent": {
+      "ip": "192.168.176.10",
+      "name": "webserver1",
+      "id": "002"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.193.131"
+    },
+    "rule": {
+      "firedtimes": 1,
+      "mail": false,
+      "level": 3,
+      "description": "Nginx error message.",
+      "groups": [
+        "nginx",
+        "web"
+      ],
+      "id": "31301"
+    },
+    "location": "/var/log/nginx/error.log",
+    "decoder": {
+      "parent": "nginx-errorlog",
+      "name": "nginx-errorlog"
+    },
+    "id": "1797872238.15596710",
+    "full_log": "2026/12/21 16:57:11 [error] 1174#1174: *55 FastCGI sent in stderr: \"Primary script unknown\" while reading response header from upstream, client: 192.168.193.131, server: _, request: \"GET /uploads/updaes102.php?cmd=[REDACTED_COMMAND_WITH_EXPOSED_CREDENTIAL] HTTP/1.1\", upstream: \"fastcgi://unix:/run/php/php-fpm.sock:\", host: \"192.168.193.134\"",
+    "timestamp": "2026-12-21T16:57:18.588+0000"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-12-21T16:57:18.588Z"
+    ]
+  },
+  "sort": [
+    1797872238588
+  ],
+  "_redaction_note": "The original cmd query contained a plaintext lab password. The complete command and credential are intentionally not reproduced in this public evidence copy."
+}
