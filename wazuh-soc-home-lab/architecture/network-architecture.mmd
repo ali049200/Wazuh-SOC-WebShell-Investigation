@@ -1,0 +1,16 @@
+flowchart LR
+    subgraph WAN
+        K["Kali attacker\n192.168.193.131"]
+    end
+    P{"pfSense firewall"}
+    subgraph DMZ
+        W["webserver1\n192.168.176.10\nWazuh Agent 002"]
+    end
+    subgraph LAN
+        H["windows_host\n10.10.10.2\nWazuh Agent 001"]
+        S["Wazuh Server\n10.10.10.100"]
+    end
+    K --> P
+    P --> W
+    P --> H
+    P --> S

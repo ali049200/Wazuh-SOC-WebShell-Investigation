@@ -1,0 +1,86 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 21, 2026 @ 18:58:36.561",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:58:36.179",windows_host,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 21, 2026 @ 18:58:31.098",windows_host,IIS NetworkCleartext Logon Success,3,60200
+"Dec 21, 2026 @ 18:58:31.087",windows_host,Windows User Logoff,3,60137
+"Dec 21, 2026 @ 18:58:31.084",windows_host,Windows Logon Success,3,60106
+"Dec 21, 2026 @ 18:58:31.071",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:58:31.071",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:58:31.030",windows_host,Suspicious Windows cmd shell execution,3,92032
+"Dec 21, 2026 @ 18:58:31.028",windows_host,Windows command prompt started by an abnormal process,4,92052
+"Dec 21, 2026 @ 18:58:14.868",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:58:13.548",windows_host,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 21, 2026 @ 18:58:09.380",windows_host,Suspicious Windows cmd shell execution,3,92032
+"Dec 21, 2026 @ 18:58:08.729",windows_host,IIS NetworkCleartext Logon Success,3,60200
+"Dec 21, 2026 @ 18:58:08.719",windows_host,Windows User Logoff,3,60137
+"Dec 21, 2026 @ 18:58:08.716",windows_host,Windows Logon Success,3,60106
+"Dec 21, 2026 @ 18:58:08.705",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:58:08.702",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:58:08.187",windows_host,Windows command prompt started by an abnormal process,4,92052
+"Dec 21, 2026 @ 18:57:46.716",windows_host,Application Compatibility Database launched,12,92058
+"Dec 21, 2026 @ 18:57:18.588",webserver1,Nginx error message.,3,31301
+"Dec 21, 2026 @ 18:57:18.544",webserver1,Web server 400 error code.,5,31101
+"Dec 21, 2026 @ 18:56:37.866",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:56:37.761",windows_host,Suspicious Windows cmd shell execution,3,92032
+"Dec 21, 2026 @ 18:56:36.704",windows_host,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 21, 2026 @ 18:56:32.158",windows_host,Suspicious Windows cmd shell execution,3,92032
+"Dec 21, 2026 @ 18:56:30.743",windows_host,IIS NetworkCleartext Logon Success,3,60200
+"Dec 21, 2026 @ 18:56:30.733",windows_host,Windows User Logoff,3,60137
+"Dec 21, 2026 @ 18:56:30.731",windows_host,Windows Logon Success,3,60106
+"Dec 21, 2026 @ 18:56:30.719",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:56:30.717",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:56:30.675",windows_host,Windows command prompt started by an abnormal process,4,92052
+"Dec 21, 2026 @ 18:55:55.881",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:55:34.156",windows_host,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 21, 2026 @ 18:55:32.831",windows_host,Sysmon: PowerShell launched with -EncodedCommand,12,100501
+"Dec 21, 2026 @ 18:55:32.829",windows_host,Windows command prompt started by an abnormal process,4,92052
+"Dec 21, 2026 @ 18:55:32.263",windows_host,IIS NetworkCleartext Logon Success,3,60200
+"Dec 21, 2026 @ 18:55:32.251",windows_host,Windows User Logoff,3,60137
+"Dec 21, 2026 @ 18:55:32.247",windows_host,Windows Logon Success,3,60106
+"Dec 21, 2026 @ 18:55:32.229",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:55:32.226",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:54:07.196",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:54:07.194",windows_host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 21, 2026 @ 18:54:07.190",windows_host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 21, 2026 @ 18:54:07.188",windows_host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 21, 2026 @ 18:54:07.181",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:54:07.179",windows_host,High severity: service logon activity (67024) following failed logons (60122),12,100402
+"Dec 21, 2026 @ 18:54:07.168",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:54:07.166",windows_host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 21, 2026 @ 18:54:07.163",windows_host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 21, 2026 @ 18:54:07.160",windows_host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 21, 2026 @ 18:54:07.152",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:54:07.149",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:54:07.140",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:54:07.135",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:54:07.132",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:54:07.122",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:54:07.114",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:54:07.111",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:54:07.101",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:54:07.101",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:54:07.093",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:50:50.217",wazuh-server,pfSense denied connection from 192.168.176.10:46012 to 10.10.10.2:8443,5,100201
+"Dec 21, 2026 @ 18:50:49.216",wazuh-server,pfSense denied connection from 192.168.176.10:45814 to 10.10.10.2:8080,5,100201
+"Dec 21, 2026 @ 18:50:48.220",wazuh-server,pfSense denied connection from 192.168.176.10:34492 to 10.10.10.2:5985,5,100201
+"Dec 21, 2026 @ 18:50:47.215",wazuh-server,Possible port scan: multiple denied connections from 192.168.176.10 within 2 minutes,10,100202
+"Dec 21, 2026 @ 18:50:46.215",wazuh-server,pfSense denied connection from 192.168.176.10:54378 to 10.10.10.2:5432,5,100201
+"Dec 21, 2026 @ 18:50:45.220",wazuh-server,pfSense denied connection from 192.168.176.10:43220 to 10.10.10.2:3389,5,100201
+"Dec 21, 2026 @ 18:50:44.219",wazuh-server,pfSense denied connection from 192.168.176.10:55236 to 10.10.10.2:3306,5,100201
+"Dec 21, 2026 @ 18:50:43.219",wazuh-server,pfSense denied connection from 192.168.176.10:43962 to 10.10.10.2:1433,5,100201
+"Dec 21, 2026 @ 18:50:42.219",wazuh-server,pfSense denied connection from 192.168.176.10:35500 to 10.10.10.2:445,5,100201
+"Dec 21, 2026 @ 18:50:41.216",wazuh-server,pfSense denied connection from 192.168.176.10:42336 to 10.10.10.2:443,5,100201
+"Dec 21, 2026 @ 18:50:40.217",wazuh-server,pfSense denied connection from 192.168.176.10:38756 to 10.10.10.2:143,5,100201
+"Dec 21, 2026 @ 18:50:39.219",wazuh-server,pfSense denied connection from 192.168.176.10:46270 to 10.10.10.2:139,5,100201
+"Dec 21, 2026 @ 18:50:38.219",wazuh-server,pfSense denied connection from 192.168.176.10:50466 to 10.10.10.2:135,5,100201
+"Dec 21, 2026 @ 18:50:37.206",wazuh-server,pfSense denied connection from 192.168.176.10:40158 to 10.10.10.2:110,5,100201
+"Dec 21, 2026 @ 18:50:36.206",wazuh-server,pfSense denied connection from 192.168.176.10:38956 to 10.10.10.2:80,5,100201
+"Dec 21, 2026 @ 18:50:34.205",wazuh-server,pfSense denied connection from 192.168.176.10:57630 to 10.10.10.2:25,5,100201
+"Dec 21, 2026 @ 18:50:33.944",windows_host,Non service account logged off.,3,67023
+"Dec 21, 2026 @ 18:50:33.937",windows_host,Special privileges assigned to new logon.,3,67028
+"Dec 21, 2026 @ 18:50:33.935",windows_host,Service logon event registered from non standard service account.,3,67024
+"Dec 21, 2026 @ 18:50:33.211",wazuh-server,pfSense denied connection from 192.168.176.10:54132 to 10.10.10.2:23,5,100201
+"Dec 21, 2026 @ 18:50:32.209",wazuh-server,pfSense denied connection from 192.168.176.10:56922 to 10.10.10.2:21,5,100201
+"Dec 21, 2026 @ 18:50:15.057",webserver1,File added to the system.,5,554
+"Dec 21, 2026 @ 18:49:26.418",webserver1,PAM: Login session closed.,3,5502
+"Dec 21, 2026 @ 18:49:26.418",webserver1,PAM: Login session closed.,3,5502
